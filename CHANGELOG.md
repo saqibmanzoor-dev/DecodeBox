@@ -5,6 +5,93 @@ All notable changes to OWASP DecodeBox are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/).
 
+## [0.5.0](https://github.com/OWASP/DecodeBox/compare/v0.4.0...v0.5.0) (2026-12-27)
+
+### Added
+
+- add search filter to saved recipes library ([`759b166`](https://github.com/OWASP/DecodeBox/commit/759b166907077d7383036c4ba39756f40843567a), [#206](https://github.com/OWASP/DecodeBox/pull/206))
+- **analysis:** report Nano (XNO) addresses as wallet indicators ([`e737701`](https://github.com/OWASP/DecodeBox/commit/e7377018796c1ddc5525ae44cee0c201d5503123), [#176](https://github.com/OWASP/DecodeBox/pull/176))
+- **cli:** add standalone npm package with verified SDK ([`b3b09c7`](https://github.com/OWASP/DecodeBox/commit/b3b09c787ca5413647009dfb7fa53f6a9dde29eb), [#160](https://github.com/OWASP/DecodeBox/pull/160))
+- **cli:** analyse files and stdin with a versioned JSON report ([`06082a5`](https://github.com/OWASP/DecodeBox/commit/06082a5ff99a1552c19346c5737e484f7772ceb2), [#183](https://github.com/OWASP/DecodeBox/pull/183))
+- **cli:** analyse files and stdin with a versioned JSON report ([`0d7a3a0`](https://github.com/OWASP/DecodeBox/commit/0d7a3a01e0b4b2926a08fbfb80b9a3568b158823)), closes [#150](https://github.com/OWASP/DecodeBox/issues/150)
+- **docs:** keep hidden arguments out of the runner and SDK example ([`1dc5021`](https://github.com/OWASP/DecodeBox/commit/1dc50215fe7cedc24c49dd66e2cb5e128179b13b), [#205](https://github.com/OWASP/DecodeBox/pull/205))
+- **engine:** annotate codec operation directions ([`5aa64ae`](https://github.com/OWASP/DecodeBox/commit/5aa64ae3b44aca22b1c8f43a73bb88749ddcc59d), [#198](https://github.com/OWASP/DecodeBox/pull/198))
+- **engine:** describe conditional operation arguments ([`ce79028`](https://github.com/OWASP/DecodeBox/commit/ce79028002d470cbe5035ff46ff19bd00fefa0d7))
+- **forensics:** support explicit UTF-16LE alignments and refine automatic selection ([`486b97b`](https://github.com/OWASP/DecodeBox/commit/486b97b747e75fc26ad3d3c1680b6b25bbb6755f))
+- **forensics:** support UTF-16LE in Extract strings ([`7756d81`](https://github.com/OWASP/DecodeBox/commit/7756d818e22193dbdc523c7d4f39461c0d90ec4b))
+- **sdk:** add explicit codec direction metadata ([`5274088`](https://github.com/OWASP/DecodeBox/commit/5274088091f076fab4904dded11ce81b97c92f6d))
+- **sdk:** define public codec metadata types ([`bc2461e`](https://github.com/OWASP/DecodeBox/commit/bc2461e9c818db44459e6cea2caa3da6da74453a))
+- **sdk:** expose codec metadata in operations ([`fc6623c`](https://github.com/OWASP/DecodeBox/commit/fc6623cf357e85abe431e3234d5941eb14bf77be))
+- **ui:** show dependent arguments when their controlling option matches ([`1bfbe48`](https://github.com/OWASP/DecodeBox/commit/1bfbe4838453c15f00aa4943031265e601b3c6b4))
+
+### Changed
+
+- **encodings:** convert Base58 by splitting the number in halves ([`bd9d2ff`](https://github.com/OWASP/DecodeBox/commit/bd9d2ffbfdd98468e18e7d11afd3e7de68927962), [#181](https://github.com/OWASP/DecodeBox/pull/181))
+- **tests:** consolidate test suites under root tests directory ([`d85aa61`](https://github.com/OWASP/DecodeBox/commit/d85aa61fad7b38cbb353ccc15d47a0d609d8ccdc), [#197](https://github.com/OWASP/DecodeBox/pull/197))
+- **tests:** move app and component tests ([`13c3fc8`](https://github.com/OWASP/DecodeBox/commit/13c3fc8716880a05fc4479c8e9f9b492a346101e))
+- **tests:** move engine test suite ([`dbf2531`](https://github.com/OWASP/DecodeBox/commit/dbf253181d74770c2ac61944785cdc93a31682f8))
+- **tests:** move hooks lib sdk and store tests ([`4750dc5`](https://github.com/OWASP/DecodeBox/commit/4750dc54cd615775330e2c00a42c3b6191b38980))
+- **tests:** move SDK distribution tests ([`f3e2b52`](https://github.com/OWASP/DecodeBox/commit/f3e2b52b18be4f27855c12ad46481ed4758fd94e))
+- **tests:** update tooling paths and documentation ([`bc7dab5`](https://github.com/OWASP/DecodeBox/commit/bc7dab57c3ca1d7000c00e8f1df29d73bb21e8b3))
+- **ui:** bound JsonView tokenization and DOM nodes for large payloads ([`f2d056c`](https://github.com/OWASP/DecodeBox/commit/f2d056cc05745587568826b6359c58377ebeaa8c), [#211](https://github.com/OWASP/DecodeBox/pull/211))
+- **ui:** memoize OutputPane formatting and clean up copy timer ([`67d5c63`](https://github.com/OWASP/DecodeBox/commit/67d5c6323f61f99aaca7e1cb01de54f4fe967a63), [#214](https://github.com/OWASP/DecodeBox/pull/214))
+
+### Fixed
+
+- address file-open review notes ([`f395aae`](https://github.com/OWASP/DecodeBox/commit/f395aaeea9d38faa784e459078dd56e51a5d96e4), [#199](https://github.com/OWASP/DecodeBox/pull/199))
+- allow line-wrapped delimited hex in detection ([`c993d0b`](https://github.com/OWASP/DecodeBox/commit/c993d0b2d2c3a2ebb254c3cf98e6469ffb6ee67e), [#172](https://github.com/OWASP/DecodeBox/pull/172))
+- allow whitespace-grouped hex and reject mixed separators ([`7f87048`](https://github.com/OWASP/DecodeBox/commit/7f87048f69a5e4ccf6e5eaf22d8c452dbad71c11))
+- **cli:** pin the bundled SDK to the verified v0.4.0 archive ([`22dc22c`](https://github.com/OWASP/DecodeBox/commit/22dc22cf74b32a9b880d7e56236fae30c513e6ac), [#212](https://github.com/OWASP/DecodeBox/pull/212))
+- **cli:** preserve stream error codes and count indicator kinds safely ([`0b2747c`](https://github.com/OWASP/DecodeBox/commit/0b2747c9726b26e7148d54746f507e4026a88fbc))
+- **cli:** update SDK pin to 0.4.0 and harden loader ([`5317f75`](https://github.com/OWASP/DecodeBox/commit/5317f759851b1d62d804ff812e362af8b52aae0c))
+- colon-delimited hex input ([`e2c185c`](https://github.com/OWASP/DecodeBox/commit/e2c185ceaca33a66c81e5d3dccedfbf2ece60f01))
+- **csv:** reject unterminated fields and preserve quoted line breaks ([`88cb159`](https://github.com/OWASP/DecodeBox/commit/88cb1592b745309b494da6ccce3925183d2ead0b), [#210](https://github.com/OWASP/DecodeBox/pull/210))
+- decode empty input to empty output in From Hex and From Binary ([`708fff7`](https://github.com/OWASP/DecodeBox/commit/708fff72ed01f35a596afffd705e230bde0da31e), [#194](https://github.com/OWASP/DecodeBox/pull/194))
+- discard a failed recipe result when its input or steps change ([`f7a37f5`](https://github.com/OWASP/DecodeBox/commit/f7a37f5ef8f5e9f6b1c231f75ed261caa1006ab3), [#201](https://github.com/OWASP/DecodeBox/pull/201))
+- **docs:** override parse5 in unhead to patched 8.1.1 ([`736a6de`](https://github.com/OWASP/DecodeBox/commit/736a6de57d2732298292e056a73f5a3bb6f29dc6), [#178](https://github.com/OWASP/DecodeBox/pull/178))
+- drop stale worker analysis results on input change ([`9de094b`](https://github.com/OWASP/DecodeBox/commit/9de094bf655c4ec431d5c928490bd9c231db996f), [#207](https://github.com/OWASP/DecodeBox/pull/207))
+- **encodings:** decode empty input to empty output in From Hex and From Binary ([`3dc1da7`](https://github.com/OWASP/DecodeBox/commit/3dc1da7b7cb6ef9c797d01a59592aa29991eb4cd))
+- escape backslashes before pipes in indicator values ([`ce53a88`](https://github.com/OWASP/DecodeBox/commit/ce53a88d16f6391fbf874bcfe6d8b0ddb56e77c7), [#169](https://github.com/OWASP/DecodeBox/pull/169))
+- flag truncated analysis scans ([`1b5e02a`](https://github.com/OWASP/DecodeBox/commit/1b5e02aa59af14e8c499423395688a46fd75b26a), [#188](https://github.com/OWASP/DecodeBox/pull/188))
+- flag truncated analysis when indicator/finding scans hit limits ([`d5cfce0`](https://github.com/OWASP/DecodeBox/commit/d5cfce07cadc2166b43e01bc696e759f80ef8bae))
+- focus the Operations input on render without polling the document ([`db22a17`](https://github.com/OWASP/DecodeBox/commit/db22a177e5fee02da9613e87f4072825e6277d42), [#190](https://github.com/OWASP/DecodeBox/pull/190))
+- **forensics:** distinguish shifted Latin-1 tails and leading gaps in UTF-16LE ([`ccc7eb7`](https://github.com/OWASP/DecodeBox/commit/ccc7eb7c8d2d1feb58124717f30b925479d86f41))
+- **forensics:** preserve mixed-script UTF-16LE runs across byte alignments ([`0a0f294`](https://github.com/OWASP/DecodeBox/commit/0a0f2947ee5e81eb3a94ad072f69cd1ebd77a5ee))
+- **forensics:** preserve UTF-16LE runs across partial bytes and padded separators ([`7d0fd52`](https://github.com/OWASP/DecodeBox/commit/7d0fd525f756693cb3b326bd3c9f2f434bd8e051))
+- **hexdump:** verify the final offset before discarding a trailing hex line ([`6132d70`](https://github.com/OWASP/DecodeBox/commit/6132d700e259531d0ce3ef8b69fbebbac4c97235), [#209](https://github.com/OWASP/DecodeBox/pull/209))
+- hide stale error banner and test step-1 failure ([`dcb5f62`](https://github.com/OWASP/DecodeBox/commit/dcb5f62264ca9ded17eed6082da2dac16784d511))
+- ignore trailing length line in from-hexdump ([`18887be`](https://github.com/OWASP/DecodeBox/commit/18887be064f80128e96f3680237b0ef0f2204374))
+- keep loaded file state in sync ([`d71269a`](https://github.com/OWASP/DecodeBox/commit/d71269addd108dd86ea7c3c9ae453479159b1a8f))
+- keep the file name with the current input across pane changes ([`543d7f6`](https://github.com/OWASP/DecodeBox/commit/543d7f60ea0c8a2c6c4569bb84bb6e6de66d627b))
+- leave layer search on mobile and request focus in Operations ([`d8b365d`](https://github.com/OWASP/DecodeBox/commit/d8b365d85d6228d276cf9326f5a4d5a01e0d716f))
+- move hex delimiter validation to from-hex detection.test ([`f268741`](https://github.com/OWASP/DecodeBox/commit/f268741d0f3579000088be5df9a91f3f12873489))
+- open operations pane on navbar search click ([`39cc4ed`](https://github.com/OWASP/DecodeBox/commit/39cc4edd2f1e288d992bae7745b3de06964a1b60))
+- preserve backslashes before pipes in indicator tables ([`f2aae93`](https://github.com/OWASP/DecodeBox/commit/f2aae93eb6a8e4357575a7dfc28cb73b3cc55dae))
+- preserve backslashes in indicator code spans ([`357e76d`](https://github.com/OWASP/DecodeBox/commit/357e76de3dd71807631df2f2b86cc6d87fda73b4))
+- preserve explicit empty records in parseCsv ([`f2923b9`](https://github.com/OWASP/DecodeBox/commit/f2923b9066c1f0f03b87f7edcea4b4e61c2785b1))
+- report malformed recipe input and verify recovery ([`d8b251e`](https://github.com/OWASP/DecodeBox/commit/d8b251e7b2d89cb3873e5d809f4ae540dbce2349))
+- **sdk:** isolate visibility conditions in public operation definitions ([`aeec2c5`](https://github.com/OWASP/DecodeBox/commit/aeec2c5b2c86c4dc40fac4176e2db977d3e04b0f))
+- **sdk:** keep signature format conversion out of directional codecs ([`e35b7a8`](https://github.com/OWASP/DecodeBox/commit/e35b7a8c71bc42b9cb7101b3e1498cc6223e6a7f))
+- **sdk:** omit text-integer until its output format can select a direction ([`dc5f2a6`](https://github.com/OWASP/DecodeBox/commit/dc5f2a65da781d5b48be4cc91922037b22823ff2))
+- **sdk:** reject custom null-prototype-chain objects in record() ([`432eb30`](https://github.com/OWASP/DecodeBox/commit/432eb301386580de68df393face3b1897b52266d), [#184](https://github.com/OWASP/DecodeBox/pull/184))
+- **sdk:** reject detached buffers, ignore shadowed length, and accept cross-realm plain objects ([`7512422`](https://github.com/OWASP/DecodeBox/commit/7512422bbc1efe85eeb252ebf3f6ee73c0d9cbf7))
+- **sdk:** restore both string escaping codecs ([`fdb55d4`](https://github.com/OWASP/DecodeBox/commit/fdb55d4aa23faebe772399b6e8d3974b71a60145))
+- **sdk:** restore NATO alphabet encoding in CodecLab ([`8439119`](https://github.com/OWASP/DecodeBox/commit/843911978df6b3bf6d399ab36d71d6a6cf889228))
+- **sdk:** verify cross-realm Object prototype without reading toStringTag ([`a70f4fa`](https://github.com/OWASP/DecodeBox/commit/a70f4fa296fec953095e621afcf0da531da012ee))
+- show the loaded filename in narrow panes and allow clearing empty files ([`f926ee1`](https://github.com/OWASP/DecodeBox/commit/f926ee114aac036771bcc764192dac6dbc899cba))
+- slice indicator value before escaping pipes ([`6cbe3ea`](https://github.com/OWASP/DecodeBox/commit/6cbe3eaf0415e9c46b95bf0561ac3a22a6776c3d))
+- **test:** isolate Vite caches and serialize browser regressions ([#186](https://github.com/OWASP/DecodeBox/pull/186)) ([`85056e5`](https://github.com/OWASP/DecodeBox/commit/85056e59f420034ca5589d2b6c4bd77fc92d509b))
+- **ui:** allow clearing numeric argument inputs without snapping to zero ([`cadf55c`](https://github.com/OWASP/DecodeBox/commit/cadf55c892a7f5b28875512618370d7fc1ac5371), [#170](https://github.com/OWASP/DecodeBox/pull/170))
+- **ui:** enter editing mode only on input change in NumberArgInput ([`6d9aece`](https://github.com/OWASP/DecodeBox/commit/6d9aece5326b5cdd42696cc4d3b22aef63c01c8c))
+- **ui:** expire previous copy feedback when subsequent copy is pending ([`6f0c2ef`](https://github.com/OWASP/DecodeBox/commit/6f0c2effe299916d1b5ee444c7598a5d66acd1be))
+- **ui:** keep dialog headers visible and scroll content in short viewports ([`6896174`](https://github.com/OWASP/DecodeBox/commit/6896174ba091763a18621e67bfdff5ee090e12fe))
+- **ui:** simplify NumberArgInput blur handler to preserve external updates ([`783385f`](https://github.com/OWASP/DecodeBox/commit/783385fa6a7239a7adce035eff90987b63e6fb2e))
+- use codeSpan for indicator values in Markdown report ([`bf5c7d3`](https://github.com/OWASP/DecodeBox/commit/bf5c7d39ccfbd15f98f419b1b6903cc5070ff996))
+
+### SDK Distribution
+
+- SDK archive for version `0.5.0` is available in the [SDK v1 directory](https://github.com/OWASP/DecodeBox/tree/gh-pages/sdk/v1).
+
 ## [0.4.0](https://github.com/OWASP/DecodeBox/compare/v0.3.5...v0.4.0) (2026-12-21)
 
 ### Added
